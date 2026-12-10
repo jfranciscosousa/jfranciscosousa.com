@@ -25,27 +25,27 @@
     "typescript": "^7.0.2"
   },
   "dependencies": {
-    "@astrojs/markdown-remark": "^7.3.8",
-    "@astrojs/mdx": "^8.1.5",
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.4",
+    "@astrojs/markdown-remark": "^7.3.10",
+    "@astrojs/mdx": "^8.1.6",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.11",
+    "astro": "^7.4.14",
     "astro-remote": "^0.3.4",
     "date-fns": "^4.4.0",
     "markdown-it": "^15.0.3",
     "node-addon-api": "^8.9.2",
     "node-gyp": "^13.1.0",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "rel-to-abs": "^0.1.0",
     "remark-code-titles": "^0.1.2",
     "sanitize-html": "^2.18.2",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "tailwindcss": "^4.3.5",
     "xml2js": "^0.6.2"
   },
-  "packageManager": "pnpm@12.21.0",
+  "packageManager": "pnpm@12.28.0",
   "engines": {
     "node": "^22.13.0 || >=24"
   }
