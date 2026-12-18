@@ -7,7 +7,7 @@
 - Keep the pnpm versions in `.tool-versions` and `package.json` in sync. GitHub Actions reads the Node and pnpm versions from `.tool-versions`.
 - Node.js 26.15.1 or later is required: earlier 26.x releases have [a critical `JSON.parse()` vulnerability (CVE-2026-143945)](https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability). The site is static, so Node runs only at build time.
 - Without `HARDCOVER_TOKEN`, the build uses a local book fixture.
-- The Astro build produces static files for Vercel. `vercel.json` does not pin Node. Check the Vercel project runtime and package manager before deployment; local CI does not verify these settings or the live Hardcover integration.
+- Vercel selects Node.js `26.x` from `package.json` (`engines.node`) for the static Astro build. Recorded 2026-12-18.
 
 ## Audit and temporary pins
 
