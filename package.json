@@ -11,7 +11,7 @@
     "astro": "astro",
     "lint": "prettier --check .",
     "format": "prettier --write .",
-    "ts-check": "astro sync && tsc --noEmit --skipLibCheck",
+    "ts-check": "astro sync && tsrs --noEmit --skipLibCheck",
     "a11y": "pa11y-ci dist/*.html dist/**/*.html dist/**/**/*.html",
     "ci": "npm run lint && npm run ts-check && npm run build-prod && npm run a11y"
   },
@@ -22,7 +22,7 @@
     "pa11y-ci": "^5.0.0",
     "prettier-plugin-astro": "^1.1.2",
     "prettier-plugin-tailwindcss": "^0.8.1",
-    "typescript": "^7.0.2"
+    "tsrs": "7.1.0"
   },
   "dependencies": {
     "@astrojs/markdown-remark": "^7.4.0",
