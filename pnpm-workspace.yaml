@@ -5,6 +5,9 @@ allowBuilds:
   sharp: true
 autoInstallPeers: false
 minimumReleaseAge: 7200
+minimumReleaseAgeExclude:
+  - tsrs@7.1.0
+  - "@tsrs/*@7.1.0"
 
 onlyBuiltDependencies:
   - "@swc/core"
