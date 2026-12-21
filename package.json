@@ -11,7 +11,7 @@
     "astro": "astro",
     "lint": "prettier --check .",
     "format": "prettier --write .",
-    "ts-check": "astro sync && tsrs --noEmit --skipLibCheck",
+    "ts-check": "astro sync && tsrs --fast --noEmit --skipLibCheck",
     "a11y": "pa11y-ci dist/*.html dist/**/*.html dist/**/**/*.html",
     "ci": "npm run lint && npm run ts-check && npm run build-prod && npm run a11y"
   },
