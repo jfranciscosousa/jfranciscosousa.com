@@ -6,8 +6,7 @@ allowBuilds:
 autoInstallPeers: false
 minimumReleaseAge: 7200
 minimumReleaseAgeExclude:
-  - tsrs@7.1.0
-  - "@tsrs/*@7.1.0"
+  - tar@8.2.2
 
 onlyBuiltDependencies:
   - "@swc/core"
@@ -18,4 +17,8 @@ onlyBuiltDependencies:
 overrides:
   "@tailwindcss/typography>postcss-selector-parser": 6.1.6
   css-what: 8.1.0
-  glob: 14.0.6
+  domutils: 4.1.2
+  glob: 15.0.15
+  parse5: 8.1.1
+  tar: 8.2.2
+  ws: 8.23.4
